@@ -1,7 +1,7 @@
 # Hi, I'm João Victor Ferrari
 
 I build and run production software with AI agents. Founder and developer of Sócia, Computer Systems student at BCIT,
-based in Vancouver. Open to developer roles in Vancouver and remote.
+based in Vancouver. Open to part-time and contract developer roles in Vancouver and remote.
 
 I also take freelance work: fast websites and custom systems for small businesses. Work and prices:
 [joaoferrari-dev.pages.dev](https://joaoferrari-dev.pages.dev)
@@ -14,9 +14,9 @@ places that still run on paper and WhatsApp. Built solo since July 2026. The pro
 customer pages, no account needed, for example [app.oisocia.com.br/p/forno-nove](https://app.oisocia.com.br/p/forno-nove). What's behind it:
 
 - **Front end:** React 19, Vite, TanStack Query, shadcn/ui, installable PWA
-- **Data:** Supabase Postgres, row level security keeping every company's data apart, 133 versioned migrations, Edge Functions
+- **Data:** Supabase Postgres, row level security keeping every company's data apart, 148 versioned migrations, Edge Functions
 - **Quality:** 300+ test files, CI on GitHub Actions, a deploy pipeline built so an update never takes the live app down
-- **Next:** the first three real businesses go live in person in December 2026
+- **Next:** the first real businesses, family-run shops in Salvador, Brazil, go live with me there in person
 
 ## How I build with AI agents
 
