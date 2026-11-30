@@ -28,13 +28,19 @@ strongest to review. In September 2026 that added up to 1,231 commits across the
 
 The method is open source: [**metodo-agentic**](https://github.com/joaoferrari12/metodo-agentic) packages it as eleven
 Claude Code skills you install with two commands (Apache-2.0), including how to run parallel agent sessions from one
-board and builders in their own git worktrees. In its evals (November 2026), answers passed 33 of 33 runs with the
-skills installed and 12 of 33 without them.
+board and builders in their own git worktrees. In its evals (November 2026, rerun alone on a quiet machine), answers passed 32 of 33
+runs with the skills installed and 13 of 33 without them.
 
 The agents also work outside the code: they drive a real browser on live sites, control an Android phone from the PC
 (scrcpy + adb), and run scheduled jobs under hard rules, like my freelance pipeline, which reads replies and drafts
 proposals and never sends one without my yes. Two measured cases, with what they cost and what went wrong:
 [agents at work](https://joaoferrari-dev.pages.dev/sites/?lang=en#agentes).
+
+| An agent with hard rules | Five agent sessions, one board |
+|---|---|
+| ![Scheduled agent reads four fake-order scam messages, opens no link or attachment and finds 0 real orders](assets/demos/esteira-en.gif) | ![Five agent sessions on one board and three builders in git worktrees, each with tokens and minutes](assets/demos/orquestradora-en.gif) |
+| **Skills that prove themselves** | **The agent on my phone** |
+| ![metodo-agentic evals: 32 of 33 runs pass with the plugin, 13 of 33 without](assets/demos/eval-en.gif) | ![An agent on a Samsung S23 opens the hub, taps, scrolls and opens a case, driven from the PC with scrcpy and adb](assets/demos/s23-phone.gif) |
 
 ## Blindagem Digital · [joaoferrari12.github.io/blindagem-digital](https://joaoferrari12.github.io/blindagem-digital/)
 
