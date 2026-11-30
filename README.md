@@ -26,13 +26,15 @@ records so far), scripted guards refuse to deploy when a rule breaks, and test r
 businesses, logging what's right and what's wrong. Subagents get a model per task: cheap to read, stronger to build,
 strongest to review. In September 2026 that added up to 1,231 commits across the Sócia repositories.
 
-The method is open source: [**metodo-agentic**](https://github.com/joaoferrari12/metodo-agentic) packages it as seven
-Claude Code skills you install with two commands (Apache-2.0). In its evals, answers passed 21 of 21 runs with the
-skills installed and 11 of 21 without them.
+The method is open source: [**metodo-agentic**](https://github.com/joaoferrari12/metodo-agentic) packages it as eleven
+Claude Code skills you install with two commands (Apache-2.0), including how to run parallel agent sessions from one
+board and builders in their own git worktrees. In its evals (November 2026), answers passed 33 of 33 runs with the
+skills installed and 12 of 33 without them.
 
 The agents also work outside the code: they drive a real browser on live sites, control an Android phone from the PC
 (scrcpy + adb), and run scheduled jobs under hard rules, like my freelance pipeline, which reads replies and drafts
-proposals and never sends one without my yes.
+proposals and never sends one without my yes. Two measured cases, with what they cost and what went wrong:
+[agents at work](https://joaoferrari-dev.pages.dev/sites/?lang=en#agentes).
 
 ## Blindagem Digital · [joaoferrari12.github.io/blindagem-digital](https://joaoferrari12.github.io/blindagem-digital/)
 
@@ -67,8 +69,9 @@ Google Play ([privacy policy](https://github.com/joaoferrari12/olympian-descent-
   [java-property-agency](https://github.com/joaoferrari12/java-property-agency) domain
 - [**blog-database-sql**](https://github.com/joaoferrari12/blog-database-sql): MySQL schema and 14 analytical queries
 - [**petvida-website**](https://github.com/joaoferrari12/petvida-website): seven-page site for Pet Vida, my family's
-  pet business in Salvador: plain HTML, CSS and JS, mobile-first, axe-core clean, WebP images cut from ~18 MB to
-  under 2 MB ([live](https://joaoferrari12.github.io/petvida-website/))
+  pet shop and vet clinic in Salvador, with demo content. Version 3.0: motion with a reason, an "open now" pill on
+  Salvador's clock, plain HTML, CSS and JS, and a 653-check Playwright battery (axe-core 0, no layout shift, 44 px
+  tap targets) ([live](https://joaoferrari12.github.io/petvida-website/))
 
 ## Stack
 
