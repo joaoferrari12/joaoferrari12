@@ -1,9 +1,10 @@
 # Hi, I'm João Victor Ferrari
 
-I build and run production software with AI agents. Founder and developer of Sócia, Computer Systems student at BCIT,
-based in Vancouver. Open to part-time and contract developer roles in Vancouver and remote.
+**Full-Stack & AI Agent Developer.** I put AI agents to work in real businesses: browser, phone, voice, multi-model.
+Founder and developer of Sócia, Computer Systems student at BCIT, based in Vancouver. Open to part-time and contract
+roles in Vancouver and remote.
 
-I also take freelance work: fast websites and custom systems for small businesses. Work and prices:
+I also take freelance work: fast websites, custom systems and AI agent automation for small businesses. Work and prices:
 [joaoferrari-dev.pages.dev](https://joaoferrari-dev.pages.dev)
 
 ## Sócia · [oisocia.com.br](https://oisocia.com.br)
@@ -28,6 +29,10 @@ strongest to review. In September 2026 that added up to 1,231 commits across the
 The method is open source: [**metodo-agentic**](https://github.com/joaoferrari12/metodo-agentic) packages it as seven
 Claude Code skills you install with two commands (Apache-2.0). In its evals, answers passed 21 of 21 runs with the
 skills installed and 11 of 21 without them.
+
+The agents also work outside the code: they drive a real browser on live sites, control an Android phone from the PC
+(scrcpy + adb), and run scheduled jobs under hard rules, like my freelance pipeline, which reads replies and drafts
+proposals and never sends one without my yes.
 
 ## Blindagem Digital · [joaoferrari12.github.io/blindagem-digital](https://joaoferrari12.github.io/blindagem-digital/)
 
