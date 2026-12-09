@@ -42,6 +42,11 @@ proposals and never sends one without my yes. Two measured cases, with what they
 | **Skills that prove themselves** | **The agent on my phone** |
 | ![metodo-agentic evals: 32 of 33 runs pass with the plugin, 13 of 33 without](assets/demos/eval-en.gif) | ![An agent on a Samsung S23 opens the hub, taps, scrolls and opens a case, driven from the PC with scrcpy and adb](assets/demos/s23-phone.gif) |
 
+## Dance by Maria · [dancebymaria.com](https://dancebymaria.com)
+
+My first client delivery: sign-up site and teacher dashboard for adult ballet classes in Vancouver. Live on the client's
+own Cloudflare account, so she runs it without me. The code stays private (client data).
+
 ## Blindagem Digital · [joaoferrari12.github.io/blindagem-digital](https://joaoferrari12.github.io/blindagem-digital/)
 
 A 10-minute digital security check-up for everyday people, in Portuguese and English: a score, an action plan, and a
